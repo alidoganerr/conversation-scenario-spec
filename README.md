@@ -1,5 +1,7 @@
 # conversation-scenario-spec
 
+[![test](https://github.com/alidoganerr/conversation-scenario-spec/actions/workflows/test.yml/badge.svg)](https://github.com/alidoganerr/conversation-scenario-spec/actions/workflows/test.yml)
+
 A JSON format for describing a practice conversation, and a validator for it.
 
 One plain file that a role-play script, a chatbot test or a training exercise can all read, without tying it to a particular tool. It stays small: who is talking, where, what they're trying to get done, and which moments are worth looking at afterwards.
